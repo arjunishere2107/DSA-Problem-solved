@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0041-first-missing-positive](https://github.com/arjunishere2107/DSA-Problem-solved/tree/master/0041-first-missing-positive) |
 | [0053-maximum-subarray](https://github.com/arjunishere2107/DSA-Problem-solved/tree/master/0053-maximum-subarray) |
 | [0485-max-consecutive-ones](https://github.com/arjunishere2107/DSA-Problem-solved/tree/master/0485-max-consecutive-ones) |
+| [1671-minimum-number-of-removals-to-make-mountain-array](https://github.com/arjunishere2107/DSA-Problem-solved/tree/master/1671-minimum-number-of-removals-to-make-mountain-array) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/arjunishere2107/DSA-Problem-solved/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/arjunishere2107/DSA-Problem-solved/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 ## Hash Table
@@ -30,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0053-maximum-subarray](https://github.com/arjunishere2107/DSA-Problem-solved/tree/master/0053-maximum-subarray) |
 | [0091-decode-ways](https://github.com/arjunishere2107/DSA-Problem-solved/tree/master/0091-decode-ways) |
+| [1671-minimum-number-of-removals-to-make-mountain-array](https://github.com/arjunishere2107/DSA-Problem-solved/tree/master/1671-minimum-number-of-removals-to-make-mountain-array) |
 ## String
 |  |
 | ------- |
@@ -92,4 +94,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1527-patients-with-a-condition](https://github.com/arjunishere2107/DSA-Problem-solved/tree/master/1527-patients-with-a-condition) |
+## Binary Search
+|  |
+| ------- |
+| [1671-minimum-number-of-removals-to-make-mountain-array](https://github.com/arjunishere2107/DSA-Problem-solved/tree/master/1671-minimum-number-of-removals-to-make-mountain-array) |
+## Greedy
+|  |
+| ------- |
+| [1671-minimum-number-of-removals-to-make-mountain-array](https://github.com/arjunishere2107/DSA-Problem-solved/tree/master/1671-minimum-number-of-removals-to-make-mountain-array) |
 <!---LeetCode Topics End-->
